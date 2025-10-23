@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|c:\\users\\kadye\\documents\\ruben\\sbx_gota\\actualizado\\fuente\\sbx_gota_general\\sbx_gota\\frm_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|solutionrelative:frm_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|c:\\users\\kadye\\documents\\ruben\\sbx_gota\\actualizado\\fuente\\sbx_gota_general\\sbx_gota\\frm_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|solutionrelative:frm_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|c:\\users\\kadye\\documents\\ruben\\sbx_gota\\actualizado\\fuente\\sbx_gota_general\\sbx_gota\\frm_agregar_pago_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|solutionrelative:frm_agregar_pago_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|c:\\users\\kadye\\documents\\ruben\\sbx_gota\\actualizado\\fuente\\sbx_gota_general\\sbx_gota\\frm_agregar_pago_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6AA0677-7933-40EF-9B72-BF03B48BBE0B}|sbx_gota.csproj|solutionrelative:frm_agregar_pago_colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_agregar_pago_colaborador.cs",
+              "DocumentMoniker": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_agregar_pago_colaborador.cs",
+              "RelativeDocumentMoniker": "frm_agregar_pago_colaborador.cs",
+              "ToolTip": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_agregar_pago_colaborador.cs",
+              "RelativeToolTip": "frm_agregar_pago_colaborador.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAnwJgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:03:43.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_agregar_pago_colaborador.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_agregar_pago_colaborador.cs",
+              "RelativeDocumentMoniker": "frm_agregar_pago_colaborador.cs",
+              "ToolTip": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_agregar_pago_colaborador.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frm_agregar_pago_colaborador.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:03:40.499Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_colaborador.cs",
+              "DocumentMoniker": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_colaborador.cs",
+              "RelativeDocumentMoniker": "frm_colaborador.cs",
+              "ToolTip": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_colaborador.cs",
+              "RelativeToolTip": "frm_colaborador.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAD4vwcBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:00:27.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_colaborador.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_colaborador.cs",
+              "RelativeDocumentMoniker": "frm_colaborador.cs",
+              "ToolTip": "C:\\Users\\kadye\\Documents\\RUBEN\\sbx_gota\\ACTUALIZADO\\Fuente\\SBX_GOTA_GENERAL\\sbx_gota\\frm_colaborador.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frm_colaborador.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T23:59:46.503Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

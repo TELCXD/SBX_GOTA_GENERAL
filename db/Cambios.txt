@@ -1,0 +1,24 @@
+CREATE PROC [dbo].[sp_consultar_cuenta_cobro_x_estado]
+	@v_buscar VARCHAR(300),
+	@v_estado VARCHAR(20)
+AS
+BEGIN
+	SELECT DISTINCT
+	A.Id_cuentaCobro,
+	A.Estado,
+	B.Id_cliente, 
+	C.NumeroIdentificacion, 
+	C.Nombres + ' ' + C.Apellidos Cliente,
+	REPLACE(FORMAT(B.MontoPrestamo, '#,##0'), ',', '.') MontoPrestamo,
+	REPLACE(FORMAT(B.ValorInteres, '#,##0'), ',', '.') ValorInteres,
+	B.PorcentajeInteres,
+	B.ModoPago,
+	B.DiaPago,
+	B.DiasFechaPago
+	FROM tbl_plan_pagos A
+	INNER JOIN tbl_cuenta_cobro B ON B.Id = A.Id_cuentaCobro
+	INNER JOIN tbl_cliente C ON C.Id = B.Id_cliente
+	WHERE (C.NumeroIdentificacion LIKE @v_buscar+'%' OR C.Nombres +' '+ C.Apellidos LIKE @v_buscar+'%')
+	AND A.Estado LIKE @v_estado+'%'
+	ORDER BY A.Id_cuentaCobro ASC;		
+END
